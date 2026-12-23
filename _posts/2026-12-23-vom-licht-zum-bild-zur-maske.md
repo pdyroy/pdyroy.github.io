@@ -34,7 +34,7 @@ Auf jeder Seite gilt dieselbe Regel: Dinge sind Tusche, nur Licht hat Farbe. Die
 
 [**Vom Pixel zur Maske**]({{ maske }}) führt in 20 Kapiteln vom einzelnen Grauwert über Schwellwert, Kernel, Gaußfilter und Wasserscheide zum U-Net und zu Foundation Models.
 
-Segmentieren heißt ausschneiden, deshalb liegt alles auf einer Schneidematte. Grauer Druck ist gemessen, farbiges Papier ist entschieden, gestrichelte Linien zeigen, wo geschnitten wird. Die Filter und einige kleine, dafür gelernte Netze rechnen live im Browser. Wo ein Kapitel ein großes Modell nur im Kleinen nachbaut, steht das dabei.
+Segmentieren heißt ausschneiden, deshalb liegt alles auf einer Schneidematte. Grauer Druck ist gemessen oder gerechnet, farbiges Papier ist entschieden, gestrichelte Linien zeigen, wo geschnitten wird. Die Zellbilder sind künstlich erzeugt, deshalb ist bei jedem Pixel bekannt, wozu es gehört. Die Filter und einige kleine, dafür gelernte Netze rechnen live im Browser. Wo ein Kapitel ein großes Modell nur im Kleinen nachbaut, steht das dabei.
 
 [![Kapitel über einzelne Zellen: Pixel wandern entlang von Pfeilen zur Mitte ihres Zellkerns, daneben sechs getrennte Kerne]({{ bilder }}maske-zellen.webp)]({{ maske }}#instanzen)
 

@@ -1,6 +1,8 @@
 # Site settings
 # angepasst für pdyroy.github.io (Minimal Mistakes, GitHub Pages)
 title: pdyroy
+locale: "de-DE"
+date_format: "%-d.%-m.%Y"
 email:
 description: >-
   Persönliche Seite von pdyroy.

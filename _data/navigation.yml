@@ -1,3 +1,7 @@
 main:
   - title: "About"
     url: /about/
+  - title: "Strahlengang"
+    url: /visuals-microscopy-3d/
+  - title: "Vom Pixel zur Maske"
+    url: /visuals-px2mask/

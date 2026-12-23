@@ -1,6 +1,8 @@
 # Site settings
 # angepasst für pdyroy.github.io (Minimal Mistakes, GitHub Pages)
 title: pdyroy
+locale: "de-DE"
+date_format: "%-d.%-m.%Y"
 email:
 description: >-
   Persönliche Seite von pdyroy.
@@ -8,6 +10,7 @@ description: >-
 github_username: pdyroy
 minimal_mistakes_skin: default
 search: true
+search_full_content: true
 
 # Build settings
 markdown: kramdown
